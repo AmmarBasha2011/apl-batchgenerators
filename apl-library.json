@@ -1,20 +1,20 @@
 {
-  "name": "batchgenerators",
-  "package": "batchgenerators",
-  "version": "1.0.0",
-  "title": "مكتبة batchgenerators — مكتبة batchgenerators للغة APL للغة APL",
-  "description": "مكتبة batchgenerators للغة APL. كلمات عربية للغة APL تلف حزمة batchgenerators.",
-  "entry": "batchgenerators_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "batchgenerators"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "batchgenerators"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-batchgenerators"
+ "name": "batchgenerators",
+ "package": "batchgenerators",
+ "version": "1.0.0",
+ "title": "مكتبة batchgenerators للغة APL",
+ "description": "مكتبة batchgenerators للغة APL. كلمات عربية للغة APL تلف حزمة batchgenerators.",
+ "entry": "batchgenerators_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "batchgenerators"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "batchgenerators"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-batchgenerators"
 }
