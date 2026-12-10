@@ -3,7 +3,7 @@
  "package": "batchgenerators",
  "version": "1.0.0",
  "title": "مكتبة batchgenerators للغة APL",
- "description": "مكتبة batchgenerators للغة APL. كلمات عربية للغة APL تلف حزمة batchgenerators.",
+ "description": "توسيع بيانات الصور الطبية بأسماء عربية: إعادة التحجيم، والتحولات المكانية، وتدوير المحاور.",
  "entry": "batchgenerators_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
